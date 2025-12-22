@@ -1,4 +1,4 @@
-# MIPS Assembly Programming – Practice Repository
+# MIPS Assembly Programming
 
 This repository contains **MIPS Assembly** practice examples and notes created by **Ahmed Hussein**. The project focuses on understanding low-level programming concepts using the **MARS simulator**.
 
